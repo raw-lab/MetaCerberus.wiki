@@ -1,5 +1,5 @@
-## Installation
-### Installing MetaCerberus 1.3 manually due to Mamba/Conda issue (Newest Version)
+
+## Installing MetaCerberus 1.3 manually due to Mamba/Conda issue (Newest Version)
 > [!IMPORTANT]
 > You still need to have Mamba and Conda installed. Just can't use Mamba/Conda directly for the new version, currently. Click [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) for Conda download instructions.
 >  
@@ -14,19 +14,19 @@ conda activate MetaCerberus-1.3.0
 metacerberus.py --download
 ```
 
-### Installing MetaCerberus 1.2.1 and below (due to current Mamba and Conda errors)
+## Installing MetaCerberus 1.2.1 and below (due to current Mamba and Conda errors)
 
 > [!NOTE] 
 > We will update this as soon as Mamba/Conda corrects this error. 
 
-#### Option 1) Mamba
+### Option 1) Mamba
 
 > [!NOTE]
 > Make sure to install Mamba in your base Conda environment unless you have OSX with ARM architecture (M1/M2 Macs). Follow the OSX-ARM instructions below if you have a Mac with ARM architecture.
 
 * Mamba install from bioconda with all dependencies:
 
-##### __Linux/OSX-64__
+#### __Linux/OSX-64__
 1. Install Mamba using Conda
 
 In command line, type:
@@ -42,7 +42,7 @@ mamba create -n metacerberus -c bioconda -c conda-forge metacerberus
 conda activate metacerberus
 metacerberus.py --setup
 ```
-##### OSX-ARM (M1/M2) [if using a Mac with ARM architecture]
+#### OSX-ARM (M1/M2) [if using a Mac with ARM architecture]
  
 1. Set up Conda environment
 
@@ -69,7 +69,7 @@ metacerberus.py --setup
 > [!NOTE] 
 > Mamba is the fastest installer. Anaconda or miniconda can be slow. Also, install Mamba from Conda, NOT from pip. The Mamba from pip doesn't work for install. 
 
-#### Option 2) Anaconda - Linux/OSX-64 Only
+### Option 2) Anaconda - Linux/OSX-64 Only
 
 - Anaconda install from bioconda with all dependencies:
 
