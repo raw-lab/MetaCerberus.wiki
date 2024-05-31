@@ -6,6 +6,8 @@ The following are links to helpful webpages based on your operating system. Thes
 
 ### Mac
 
+Click [here](https://support.apple.com/guide/terminal/what-is-terminal-trmld4c92d55/2.14/mac/14.0) for terminal basics.
+
 ### Windows - MUST use Ubuntu
 
 Click [here](https://ubuntu.com/desktop/wsl) for the Ubuntu download page, or download in the Microsoft store. 
