@@ -1,6 +1,4 @@
-## Prerequisites and Dependencies
-
-- python >= 3.8
+- **python >= 3.8**
 
 ### Available from Bioconda - external tool list
 
