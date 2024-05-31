@@ -1,5 +1,7 @@
 [About](https://github.com/raw-lab/MetaCerberus/wiki/About)
      
+[Command Line Basics by OS](https://github.com/raw-lab/MetaCerberus/wiki/General-Terminal---Command-Line-Links-and-Info-for-Novices#operating-system)
+
 [Installation](https://github.com/raw-lab/MetaCerberus/wiki/Installation)
 
 [Overview](https://github.com/raw-lab/MetaCerberus/wiki/Overview)
