@@ -69,3 +69,25 @@
 |:----------:  | :---------------------: | :------------------: | :------------------------: | :------- | :-----------------------------: |
 | `--hmm` | A list of databases for HMMER. Use the option `--list-db` for a list of available databases [KOFam_all] | `--hmm HMM [HMM ...]` | `metacerberus.py` option | =>1 | `metacerberus.py --hmm DATABASE1 DATABASE2...` |
 | `--db-path` | Path to folder of databases [Default: under the library path of MetaCerberus] | `--db-path DB_PATH` | path to databases folder | 1 | `--db-path path/to/databases/folder` | 
+
+#### &bull; **Optional Arguments:** 
+   
+|Argument/Option    | Function [DEFAULT]    | Usage Format    | Accepted format | # Options Accepted | Example (Type as one line)  |
+|:----------:  | :---------------------: | :------------------: | :------------------------: | :------- | :-----------------------------: |
+| `--meta` | Metagenomic nucleotide sequences **(for prodigal)** [False] | `--meta` | `metacerberus.py` option | N/A | `metacerberus.py --meta` |
+| `--scaffolds` | Sequences are treated as scaffolds [False] | `--scaffolds` | `metacerberus.py` option | N/A | `metacerberus.py --scaffolds` |  
+| `--minscore` | Score cutoff for parsing HMMER results [60] | `--minscore MINSCORE` | whole integer value | 1 | `metacerberus.py --minscore 50` |
+| `--evalue` | E-value cutoff for parsing HMMER results [1e-09] | `--evalue EVALUE` | E-value | 1 | `metacerberus.py --evalue [E-value]` | 
+|  `--skip-decon` | Skip decontamination step. [False] | `--skip-decon` | `metacerberus.py` option | N/A | `metacerberus.py --skip-decon` |
+| `--skip-pca` | Skip PCA. [False] | `--skip-pca` | `metacerberus.py` option | N/A | `metacerberus.py --skip-pca` | 
+| `--cpus` | Number of CPUs to use per task. System will try to detect available CPUs if not specified [Auto Detect] | `--cpus CPUS` | whole integer value | 1 | `metacerberus.py --cpus 16` |
+| `--chunker` | Split files into smaller chunks, in Megabytes [Disabled by default] | `--chunker CHUNKER` | whole integer value | 1 | `metacerberus.py --chunker 300` |
+| `--grouped` | Group multiple fasta files into a single file before processing. When used with `--chunker` (see above) can improve speed | `--grouped` | `metacerberus.py` option | N/A | `metacerberus.py --grouped` | 
+| `--version` or `-v` | show the version number and exit | `--version` or `-v` | `metacerberus.py` option | N/A | `metacerberus.py --version` |
+| `-h` or `--help` | show this help message and exit | `-h` or `--help` | `metacerberus.py` option | N/A | `metacerberus.py -h` |
+| `--adapters` | FASTA File containing adapter sequences for trimming | `--adapters ADAPTERS` | FASTA file | 1 | `metacerberus.py --adapters /path/to/FASTA/file` |   
+| `--qc_seq` | FASTA File containing control sequences for decontamination | `--qc_seq QC_SEQ` | FASTA file | 1 | `metacerberus.py --qc_seq /path/to/FASTA/file` |
+
+>[!NOTE]
+> Arguments/options that start with `--` can also be set in a config file (specified via `-c`). Config file syntax allows: key=value, flag=true, stuff=[a,b,c] (for details, see [syntax](https://goo.gl/R74nmi). In general, **command-line values override config file values which override defaults.**
+
