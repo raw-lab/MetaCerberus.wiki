@@ -41,5 +41,5 @@
 ### Visualization of Outputs
 
 - We use Plotly to visualize the data
-- Once the program is finished running, the html reports with the visuals will be saved to the _last_ step of the pipeline.
+- Once the program is finished running, the html reports containing the visuals will be saved to the _last_ step of the pipeline.
 - The HTML files require plotly.js to be present. One has been provided in the package and is saved to the report folder.
