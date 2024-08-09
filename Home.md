@@ -20,4 +20,4 @@ MetaCerberus transforms raw sequencing (i.e. genomic, transcriptomics, metagenom
 
 
 ![image](https://raw.githubusercontent.com/raw-lab/MetaCerberus/main/img/Screenshot_20240614_205914_Gallery.jpg)
-**Art by Andra Buchan**
+**Art by [Andra Buchan](https://www.instagram.com/andradrawsstuff?igsh=MTJzb2J4aDZsemltcg==)**
