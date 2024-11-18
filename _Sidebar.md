@@ -36,6 +36,8 @@
 
 [Outputs](https://github.com/raw-lab/MetaCerberus/wiki/Outputs)
 
+[Integrated Genome Browser (IGB)](https://github.com/raw-lab/MetaCerberus/wiki/Integrated-Genome-Browser-(IGB))
+
 [Gage/Pathview](https://github.com/raw-lab/MetaCerberus/wiki/GAGE---Pathview)
 
 [Multiprocessing Multi-Computing with RAY](https://github.com/raw-lab/MetaCerberus/wiki/Multiprocessing-MultiComputing-with-RAY)
